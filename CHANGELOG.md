@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [88e3b9d] - 2026-12-26 15:06:25 IST
+
+- **Progression**: `8c065aa` --> `88e3b9d`
+- **Old Commit Hash**: `8c065aa`
+- **New Commit Hash**: `88e3b9d`
+- **Timestamp (IST)**: `2026-12-26 15:06:25 IST`
+- **Commit Message**: `feat(directory): add neighbourhood directory app and workshop organizer flow`
+
+### Progression Summary
+Merged unrelated `origin/main` history into `main` (`8c065aa`) and combined `README.md`.
+Built a Material 3 Flutter Neighbourhood Directory app in `Source-Code/` with Directory, Workshops, and Saved tabs plus an Entry Detail screen.
+Added the validated Add Workshop Organizer form (name, workshop category, description, schedule, location, phone, email) and unit tests in `test/directory_controller_test.dart`.
+Verified balanced delimiters and import resolution across all 12 Dart files; Flutter SDK is not installed on this machine, so `flutter analyze`, `flutter test`, and Chrome screenshot capture were not run.
+
+### Keylogger Report
+Local session logs exist in `setup/keylogger/Windows/logs/`: `2026-12-26__14-56-08.log` (624 B) and `2026-12-26__15-00-42.log` (101 B).
+`setup/keylogger/Windows/klog_main.exe` and both `.log` files remain untracked and were intentionally excluded from git commits.
+Raw keystroke contents were not copied into `CHANGELOG.md`; no fabricated keylog summary or screenshot was added.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
