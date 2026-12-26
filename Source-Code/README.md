@@ -6,7 +6,7 @@ A Material 3 Flutter application for browsing the neighbourhood directory and ad
 
 - **Directory tab**: Browse all local listings (Workshop Organizers, Local Services, Community Groups, Local Businesses) with live search and category filter chips.
 - **Workshops tab**: Dedicated view for Workshop Organizers with instant search.
-- **Add Workshop Organizer form**: Add a new organizer with name, workshop category, description, schedule, location/venue, contact phone, and contact email (with form validation and immediate directory updates).
+- **Add Workshop Organizer form**: Record an organizer's name, workshop category, description, neighbourhood, location/venue, schedule, and contact details (phone and email) with form validation and immediate directory updates.
 - **Listing Details screen**: View full organizer details, copy phone/email to clipboard, bookmark entries, and remove user-added listings.
 - **Saved tab**: Quick access to bookmarked entries.
 - **Material 3 light & dark theme** following system preference.

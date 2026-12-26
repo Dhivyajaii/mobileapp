@@ -14,6 +14,7 @@ void main() {
         description: 'Relaxed outdoor sketching sessions around the park.',
         schedule: 'Saturdays, 4:00 PM – 6:00 PM',
         location: 'Park Pavilion, Elm Road',
+        neighbourhood: 'Elm Terrace',
         contactPhone: '+91 98400 12345',
         contactEmail: 'priya.sketch@example.com',
       );
@@ -21,7 +22,14 @@ void main() {
       expect(controller.allEntries.length, initialCount + 1);
       expect(controller.allEntries.first.id, added.id);
       expect(added.category, EntryCategory.workshopOrganizer);
+      expect(added.neighbourhood, 'Elm Terrace');
+      expect(added.contactPhone, '+91 98400 12345');
+      expect(added.contactEmail, 'priya.sketch@example.com');
       expect(added.isUserAdded, isTrue);
+      expect(
+        controller.neighbourhoods.contains('Elm Terrace'),
+        isTrue,
+      );
       expect(
         controller.workshopOrganizers.any((entry) => entry.id == added.id),
         isTrue,
@@ -36,6 +44,7 @@ void main() {
         description: 'Introductory joinery and shelf-making workshops.',
         schedule: 'Sundays, 10:00 AM – 1:00 PM',
         location: 'Maker Shed, Cedar Lane',
+        neighbourhood: 'Cedar Park',
         contactPhone: '+91 98409 88776',
         contactEmail: 'kavya.woodwork@example.com',
       );
@@ -51,6 +60,10 @@ void main() {
       controller.setSearchQuery('woodwork');
       expect(controller.filteredEntries.length, 1);
       expect(controller.filteredEntries.first.name, contains('Woodwork'));
+
+      controller.setSearchQuery('cedar park');
+      expect(controller.filteredEntries.length, 1);
+      expect(controller.filteredEntries.first.neighbourhood, 'Cedar Park');
     });
 
     test('toggles saved state and removes entries', () {
@@ -61,6 +74,7 @@ void main() {
         description: 'Beginner-friendly guitar and rhythm workshops.',
         schedule: 'Fridays, 6:30 PM – 8:00 PM',
         location: 'Community Hall Room A',
+        neighbourhood: 'Maple Heights',
         contactPhone: '+91 98407 44321',
         contactEmail: 'rohan.jam@example.com',
       );

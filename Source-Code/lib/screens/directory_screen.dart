@@ -44,6 +44,9 @@ class _DirectoryScreenState extends State<DirectoryScreen> {
           entry.workshopCategory.toLowerCase().contains(normalized) ||
           entry.description.toLowerCase().contains(normalized) ||
           entry.location.toLowerCase().contains(normalized) ||
+          entry.neighbourhood.toLowerCase().contains(normalized) ||
+          entry.contactPhone.toLowerCase().contains(normalized) ||
+          entry.contactEmail.toLowerCase().contains(normalized) ||
           entry.schedule.toLowerCase().contains(normalized);
     }).toList(growable: false);
   }
@@ -99,8 +102,8 @@ class _DirectoryScreenState extends State<DirectoryScreen> {
                     },
                     decoration: InputDecoration(
                       hintText: widget.workshopsOnly
-                          ? 'Search organizers, topics, or schedules...'
-                          : 'Search directory entries...',
+                          ? 'Search name, contact, or neighbourhood...'
+                          : 'Search directory entries or neighbourhoods...',
                       prefixIcon: const Icon(Icons.search_rounded),
                       suffixIcon: _searchController.text.isNotEmpty
                           ? IconButton(

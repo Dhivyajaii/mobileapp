@@ -34,8 +34,21 @@ class DirectoryController extends ChangeNotifier {
           entry.workshopCategory.toLowerCase().contains(normalizedQuery) ||
           entry.description.toLowerCase().contains(normalizedQuery) ||
           entry.location.toLowerCase().contains(normalizedQuery) ||
+          entry.neighbourhood.toLowerCase().contains(normalizedQuery) ||
+          entry.contactPhone.toLowerCase().contains(normalizedQuery) ||
+          entry.contactEmail.toLowerCase().contains(normalizedQuery) ||
           entry.schedule.toLowerCase().contains(normalizedQuery);
     }).toList(growable: false);
+  }
+
+  List<String> get neighbourhoods {
+    final values = _entries
+        .map((entry) => entry.neighbourhood.trim())
+        .where((name) => name.isNotEmpty)
+        .toSet()
+        .toList()
+      ..sort();
+    return List<String>.unmodifiable(values);
   }
 
   List<DirectoryEntry> get workshopOrganizers => _entries
@@ -67,6 +80,7 @@ class DirectoryController extends ChangeNotifier {
     required String description,
     required String schedule,
     required String location,
+    required String neighbourhood,
     required String contactPhone,
     required String contactEmail,
   }) {
@@ -79,6 +93,7 @@ class DirectoryController extends ChangeNotifier {
       description: description.trim(),
       schedule: schedule.trim(),
       location: location.trim(),
+      neighbourhood: neighbourhood.trim(),
       contactPhone: contactPhone.trim(),
       contactEmail: contactEmail.trim(),
       isUserAdded: true,

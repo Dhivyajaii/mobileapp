@@ -18,6 +18,8 @@ class _AddOrganizerScreenState extends State<AddOrganizerScreen> {
   final TextEditingController _descriptionController = TextEditingController();
   final TextEditingController _scheduleController = TextEditingController();
   final TextEditingController _locationController = TextEditingController();
+  final TextEditingController _neighbourhoodController =
+      TextEditingController();
   final TextEditingController _phoneController = TextEditingController();
   final TextEditingController _emailController = TextEditingController();
 
@@ -29,6 +31,7 @@ class _AddOrganizerScreenState extends State<AddOrganizerScreen> {
     _descriptionController.dispose();
     _scheduleController.dispose();
     _locationController.dispose();
+    _neighbourhoodController.dispose();
     _phoneController.dispose();
     _emailController.dispose();
     super.dispose();
@@ -77,6 +80,7 @@ class _AddOrganizerScreenState extends State<AddOrganizerScreen> {
       description: _descriptionController.text,
       schedule: _scheduleController.text,
       location: _locationController.text,
+      neighbourhood: _neighbourhoodController.text,
       contactPhone: _phoneController.text,
       contactEmail: _emailController.text,
     );
@@ -120,12 +124,20 @@ class _AddOrganizerScreenState extends State<AddOrganizerScreen> {
               ),
             ),
             const SizedBox(height: 20),
+            Text(
+              'Organizer Details',
+              style: theme.textTheme.titleSmall?.copyWith(
+                fontWeight: FontWeight.w700,
+                color: scheme.primary,
+              ),
+            ),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _nameController,
               textInputAction: TextInputAction.next,
               textCapitalization: TextCapitalization.words,
               decoration: const InputDecoration(
-                labelText: 'Organizer or Studio Name',
+                labelText: 'Organizer Name',
                 hintText: 'e.g., Priya Sharma — Urban Sketchers',
                 prefixIcon: Icon(Icons.person_outline_rounded),
               ),
@@ -168,16 +180,25 @@ class _AddOrganizerScreenState extends State<AddOrganizerScreen> {
               ),
               validator: (value) => _requiredValidator(value, 'Description'),
             ),
-            const SizedBox(height: 16),
-            TextFormField(
-              controller: _scheduleController,
-              textInputAction: TextInputAction.next,
-              decoration: const InputDecoration(
-                labelText: 'Schedule',
-                hintText: 'e.g., Saturdays, 4:00 PM – 6:00 PM',
-                prefixIcon: Icon(Icons.schedule_outlined),
+            const SizedBox(height: 24),
+            Text(
+              'Neighbourhood & Schedule',
+              style: theme.textTheme.titleSmall?.copyWith(
+                fontWeight: FontWeight.w700,
+                color: scheme.primary,
               ),
-              validator: (value) => _requiredValidator(value, 'Schedule'),
+            ),
+            const SizedBox(height: 12),
+            TextFormField(
+              controller: _neighbourhoodController,
+              textInputAction: TextInputAction.next,
+              textCapitalization: TextCapitalization.words,
+              decoration: const InputDecoration(
+                labelText: 'Neighbourhood',
+                hintText: 'e.g., Maple Heights, Oakwood, Cedar Park',
+                prefixIcon: Icon(Icons.map_outlined),
+              ),
+              validator: (value) => _requiredValidator(value, 'Neighbourhood'),
             ),
             const SizedBox(height: 16),
             TextFormField(
@@ -192,6 +213,25 @@ class _AddOrganizerScreenState extends State<AddOrganizerScreen> {
               validator: (value) => _requiredValidator(value, 'Location'),
             ),
             const SizedBox(height: 16),
+            TextFormField(
+              controller: _scheduleController,
+              textInputAction: TextInputAction.next,
+              decoration: const InputDecoration(
+                labelText: 'Schedule',
+                hintText: 'e.g., Saturdays, 4:00 PM – 6:00 PM',
+                prefixIcon: Icon(Icons.schedule_outlined),
+              ),
+              validator: (value) => _requiredValidator(value, 'Schedule'),
+            ),
+            const SizedBox(height: 24),
+            Text(
+              'Contact Details',
+              style: theme.textTheme.titleSmall?.copyWith(
+                fontWeight: FontWeight.w700,
+                color: scheme.primary,
+              ),
+            ),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _phoneController,
               keyboardType: TextInputType.phone,

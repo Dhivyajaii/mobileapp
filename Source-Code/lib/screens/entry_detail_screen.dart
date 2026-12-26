@@ -172,7 +172,7 @@ class EntryDetailScreen extends StatelessWidget {
               ),
               const SizedBox(height: 24),
               Text(
-                'Schedule & Location',
+                'Neighbourhood, Schedule & Location',
                 style: theme.textTheme.titleMedium?.copyWith(
                   fontWeight: FontWeight.w600,
                 ),
@@ -186,6 +186,12 @@ class EntryDetailScreen extends StatelessWidget {
                 ),
                 child: Column(
                   children: <Widget>[
+                    ListTile(
+                      leading: const Icon(Icons.map_outlined),
+                      title: const Text('Neighbourhood'),
+                      subtitle: Text(entry.neighbourhood),
+                    ),
+                    const Divider(height: 1),
                     ListTile(
                       leading: const Icon(Icons.schedule_outlined),
                       title: const Text('Schedule'),

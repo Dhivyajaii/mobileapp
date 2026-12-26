@@ -70,6 +70,7 @@ class DirectoryEntry {
     required this.description,
     required this.schedule,
     required this.location,
+    required this.neighbourhood,
     required this.contactPhone,
     required this.contactEmail,
     this.isSaved = false,
@@ -83,6 +84,7 @@ class DirectoryEntry {
   final String description;
   final String schedule;
   final String location;
+  final String neighbourhood;
   final String contactPhone;
   final String contactEmail;
   final bool isSaved;
@@ -96,6 +98,7 @@ class DirectoryEntry {
     String? description,
     String? schedule,
     String? location,
+    String? neighbourhood,
     String? contactPhone,
     String? contactEmail,
     bool? isSaved,
@@ -109,6 +112,7 @@ class DirectoryEntry {
       description: description ?? this.description,
       schedule: schedule ?? this.schedule,
       location: location ?? this.location,
+      neighbourhood: neighbourhood ?? this.neighbourhood,
       contactPhone: contactPhone ?? this.contactPhone,
       contactEmail: contactEmail ?? this.contactEmail,
       isSaved: isSaved ?? this.isSaved,
