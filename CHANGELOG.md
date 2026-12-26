@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2505025] - 2026-12-26 15:19:49 IST
+
+- **Progression**: `671f4b4` --> `95a8dc2` --> `2505025`
+- **Old Commit Hash**: `671f4b4` (changelog commit: `95a8dc2`)
+- **New Commit Hash**: `2505025`
+- **Timestamp (IST)**: `2026-12-26 15:19:49 IST`
+- **Commit Message**: `docs(readme): document Workvia app overview, roadmap, and setup`
+
+### Progression Summary
+Rewrote the root `README.md` for **Workvia** with its problem statement, expected outcome, and repository overview.
+Documented current features implemented in `Source-Code/`, planned roadmap capabilities, and core `DirectoryEntry` fields.
+Added the project folder layout, Flutter setup/build commands, and references to unit tests, `setup/AGENTS.md`, and `CHANGELOG.md`.
+
+### Keylogger Report
+Local session logs in `setup/keylogger/Windows/logs/`: `2026-12-26__14-56-08.log` (624 B) and `2026-12-26__15-00-42.log` (440 B, updated during this session).
+`setup/keylogger/Windows/klog_main.exe` and both `.log` files remain untracked and excluded from git commits.
+Raw keystroke contents were not copied into `CHANGELOG.md`; no fabricated keylog summary or screenshot was added.
+
+---
+
 ## [671f4b4] - 2026-12-26 15:14:34 IST
 
 - **Progression**: `88e3b9d` --> `e404d82` --> `671f4b4`
