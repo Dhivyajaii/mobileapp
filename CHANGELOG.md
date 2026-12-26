@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [671f4b4] - 2026-12-26 15:14:34 IST
+
+- **Progression**: `88e3b9d` --> `e404d82` --> `671f4b4`
+- **Old Commit Hash**: `88e3b9d` (changelog commit: `e404d82`)
+- **New Commit Hash**: `671f4b4`
+- **Timestamp (IST)**: `2026-12-26 15:14:34 IST`
+- **Commit Message**: `feat(directory): record organizer name, contact details, and neighbourhood`
+
+### Progression Summary
+Added a dedicated required `neighbourhood` field across `DirectoryEntry`, seed data, `DirectoryController` (including a `neighbourhoods` getter and search across neighbourhood, phone, and email), and unit tests.
+Reorganized `AddOrganizerScreen` into clear **Organizer Details**, **Neighbourhood & Schedule**, and **Contact Details** sections with validation for name, neighbourhood, phone, and email.
+Updated `EntryCard`, `EntryDetailScreen`, and `DirectoryScreen` search hints to surface organizer name, contact details, and neighbourhood clearly.
+Verified balanced delimiters and import resolution across all 12 Dart files; Flutter SDK is not installed locally so `flutter analyze` and `flutter test` were not run.
+
+### Keylogger Report
+Local session logs in `setup/keylogger/Windows/logs/`: `2026-12-26__14-56-08.log` (624 B) and `2026-12-26__15-00-42.log` (201 B, updated during this session).
+`setup/keylogger/Windows/klog_main.exe` and both `.log` files remain untracked and excluded from git commits.
+Raw keystroke contents were not copied into `CHANGELOG.md`; no fabricated keylog summary or screenshot was added.
+
+---
+
 ## [88e3b9d] - 2026-12-26 15:06:25 IST
 
 - **Progression**: `8c065aa` --> `88e3b9d`
